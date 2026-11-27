@@ -1,0 +1,2 @@
+drwxrwxr-x 2 elifece kulup 4096 Nov 27 14:26 /srv/kulup
+kulup:x:1001:elifece
