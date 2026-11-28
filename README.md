@@ -22,4 +22,4 @@
 **Adım 7 — Yedek:** /srv/kulup klasörünü tar ile sıkıştırıp ~/yedek klasörüne tarihli bir arşiv olarak kaydettim. Arşivi açmadan tar -tzf ile içindekileri listeledim.
 
 ## Yapay zekâ kullanımı
-Ödev boyunca Claude'u kullandım. WSL ve SSH kurulumunda, komutların ne işe yaradığını öğrenmede, karşılaştığım hataları (tarayıcıdaki https hatası, cron'un çalışmaması) çözmede ve komut çıktılarını okumayı öğrenmede yardım aldım. Komutları kendim çalıştırdım ve çıktıları kendim inceledim.
+Ödev boyunca Claude'u kullandım. WSL ve SSH kurulumunda, komutların ne işe yaradığını öğrenmede, karşılaştığım hataları (tarayıcıdaki https hatası, cron'un çalışmaması) çözmede ve komut çıktılarını okumayı öğrenmede yardım aldım. README'deki cümleleri yazarken Claude'un örnek cümlelerinden yardım aldım. Komutları kendim çalıştırdım ve çıktıları kendim inceledim.
